@@ -35,7 +35,7 @@ protected:
 
 class CoordinateMessage : public Message
 {
-    
+    friend int main (int argc, char *argv[]);
     float X_m;// X pos in meters
     float Y_m;
 
